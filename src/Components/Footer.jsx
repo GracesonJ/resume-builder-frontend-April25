@@ -1,0 +1,54 @@
+import React from 'react'
+
+import Button from '@mui/material/Button';
+import { ImFacebook2 } from "react-icons/im";
+import { FaInstagram } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
+
+
+
+function Footer() {
+    return (
+        <>
+
+            <div className="bg-primary py-5 px-3">
+                <div className="row">
+                    <div className="col-4">
+                        <h1 className='text-light'><span style={{color:"orange", fontSize:"40px", fontWeight:"600"}}>RB</span>uilder</h1>
+                        <p style={{textAlign:"justify"}}>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam minima harum labore placeat voluptas. Natus beatae ipsum quasi nisi error dolores, assumenda, reprehenderit repellendus iusto, quibusdam minima. Ratione, voluptas commodi.</p>
+                    </div>
+                    <div className="col-4">
+                        <h1 className='text-light'><span style={{color:"orange", fontSize:"40px", fontWeight:"600"}}>Q</span>uick <span style={{color:"orange", fontSize:"40px", fontWeight:"600"}}>L</span>inks</h1>
+                        <ul>
+                            <li><a href='' className='text-dark text-decoration-none'>Home</a></li>
+                            <li><a href='' className='text-dark text-decoration-none'>Resume Creator</a></li>
+                            <li><a href='' className='text-dark text-decoration-none'>History</a></li>
+
+                        </ul>
+                    </div>
+                    <div className="col-4 px-5">
+                        <h1 className='text-light'><span style={{color:"orange", fontSize:"40px", fontWeight:"600"}}>C</span>ontact <span style={{color:"orange", fontSize:"40px", fontWeight:"600"}}>U</span>s</h1>
+                        <form action="">
+                            <div className="d-flex justify-content-between align-items-center">
+                                <input type="text" className='form-control me-3' placeholder='Ente Your Email...' />
+                                <Button variant="outlined" color='warning' className='py-1 px-4 text-light' >Subscribe</Button>
+                            </div>
+                        </form>
+                        <div className="d-flex justify-content-between align-items-center mt-5">
+                            <ImFacebook2  className='fs-2 text-warning'/>
+                            <FaInstagram className='fs-2 text-warning' />
+                            <FaLinkedin className='fs-2 text-warning' />
+                            <FaXTwitter className='fs-2 text-warning' />
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </>
+    )
+}
+
+export default Footer
