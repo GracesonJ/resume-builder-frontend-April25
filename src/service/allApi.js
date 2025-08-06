@@ -1,4 +1,4 @@
-import { commonApi } from "./commonAPI"
+import { commonApi } from "./commonApi"
 import { serverURL } from "./serverURL"
 
 
